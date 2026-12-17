@@ -1,0 +1,6 @@
+{
+  "name": "2Kool Refrigeration | Las Cruces, NM",
+  "description": "2Kool Refrigeration — refrigeration and HVAC service in Las Cruces, NM. Call or text 575-805-1685.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
